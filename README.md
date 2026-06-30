@@ -1,6 +1,4 @@
 # Pipelined RISC-V Processor Design
-**Team 9**
-
 This repository contains the Verilog implementation, testbenches, and documentation for our 5-stage Pipelined RISC-V Processor for the Introduction to Processor Architecture course (Spring 2026).
 
 ## Directory Structure
